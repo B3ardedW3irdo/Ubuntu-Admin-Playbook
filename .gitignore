@@ -1,0 +1,10 @@
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.tar.gz
+*.sha256
+/backups/
+.vscode/
+.idea/
